@@ -108,6 +108,7 @@ src/metrics.py                   uma função por métrica
 src/tools.py                     ferramentas descritas para o modelo
 src/llm.py                       conversa com o provedor de IA
 src/app.py                       telas do painel e da conversa
+docs/                            prints do app
 tests/                           testes das métricas e do agente
 main.py                          entrada do app
 .env.example                     modelo de configuração da chave
