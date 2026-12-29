@@ -1,0 +1,20 @@
+[project]
+name = "datapilot"
+version = "0.1.0"
+description = "Painel de vendas em Python que responde perguntas em português"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2",
+    "plotly>=6.0",
+    "python-dotenv>=1.0",
+    "requests>=2.32",
+    "streamlit>=1.52",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
